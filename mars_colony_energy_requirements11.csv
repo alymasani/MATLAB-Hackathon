@@ -1,0 +1,27 @@
+Category,Value,,,,,
+Total Daily Energy Requirement,1440 kWh,,,,,
+Daytime Energy Requirement,720 kWh,,,,,
+Nighttime Energy Requirement,720 kWh,,,,,
+Instantaneous Power Requirement (for 12 hours sunlight),120 kW,,,,,
+Solar Panel Efficiency,15%,,,,,
+Solar Irradiance on Mars,590 W/m²,,,,,
+Required Power Output from Solar Panels,120 kW,,,,,
+Solar Panel Area Required,1630 m²,,,,,
+Solar Panel Count (1.5 m² per panel),1087 panels,,,,,
+Battery Storage Requirement for Nighttime,720 kWh,,,,,
+Vanadium Flow Batteries Required (100 kWh each),8 units,,,,,
+,,,,,,
+Solar Paint Supplementary Power Target,10% of solar power target (12 kW),,,,,
+Solar Paint Output (5 W/m²),5 W/m²,,,,,
+Solar Paint Area Required,2400 m²,,,,,
+,,,,,,
+System,Day Voltage (12h),Night Voltage (12h),Day Consumption (kWh),Night Consumption (kWh),Total Daily Energy (kWh),Priority Level
+Life Support Systems,50,50,300,300,600,Highest
+Heating,15,10,120,180,300,High
+Water Purification,10,5,120,40,160,Moderate
+Food Production,10,0,120,0,120,High during daytime
+Lighting,5,5,30,60,90,Moderate
+Communication Systems(Emergency),5,5,30,30,60,High
+Personal Electronics,5,5,30,30,60,Moderate
+Waste Management,5,0,30,0,30,Low during nighttime
+,,,,,Total= 1420,
